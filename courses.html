@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — ITVerse Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar (shared) -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">IT</span>
+        <span class="logo-text">
+          <strong>ITVERSE</strong>
+          <small>Academy</small>
+        </span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="courses.html" class="nav-link active">Courses</a></li>
+        <li><a href="roadmaps.html" class="nav-link">Roadmaps</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="resources.html" class="nav-link">Resources</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Home</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg> Courses</p>
+      <h1>Our <span class="accent">Courses</span></h1>
+      <p>Master the fundamentals of modern IT with our structured, hands-on courses designed for all skill levels.</p>
+    </div>
+  </section>
+
+  <!-- Courses List -->
+  <section class="section">
+    <div class="container">
+      <div class="courses-page-grid">
+        <!-- Networking -->
+        <div class="course-card-large glass-card reveal">
+          <div class="course-icon">
+            <svg viewBox="0 0 64 64" fill="none"><use href="assets/icons/networking.svg#svgView"/></svg>
+            <img src="assets/icons/networking.svg" alt="Networking" width="40" height="40" />
+          </div>
+          <h3>Networking</h3>
+          <p>Learn how computers communicate — from IP addressing and subnetting to routing, switching, and network protocols. Perfect for CCNA aspirants.</p>
+          <div class="course-topics">
+            <span>OSI Model</span>
+            <span>TCP/IP</span>
+            <span>Subnetting</span>
+            <span>Routing</span>
+            <span>DNS</span>
+            <span>VLANs</span>
+          </div>
+          <div class="course-meta">
+            <span class="meta-badge diff-beginner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Beginner — Advanced
+            </span>
+            <span class="meta-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 12 Weeks
+            </span>
+          </div>
+          <div class="course-cta-row">
+            <span class="course-price">Free <small>$49</small></span>
+            <a href="course.html#networking" class="btn btn-primary btn-sm">Start Learning</a>
+          </div>
+        </div>
+
+        <!-- Linux -->
+        <div class="course-card-large glass-card reveal reveal-delay-1">
+          <div class="course-icon">
+            <img src="assets/icons/linux.svg" alt="Linux" width="40" height="40" />
+          </div>
+          <h3>Linux</h3>
+          <p>From command line basics to system administration. Master bash, file systems, permissions, services, and shell scripting in a real-world environment.</p>
+          <div class="course-topics">
+            <span>Bash</span>
+            <span>File System</span>
+            <span>Permissions</span>
+            <span>Shell Scripting</span>
+            <span>Systemd</span>
+            <span>Networking</span>
+          </div>
+          <div class="course-meta">
+            <span class="meta-badge diff-beginner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Beginner — Advanced
+            </span>
+            <span class="meta-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 10 Weeks
+            </span>
+          </div>
+          <div class="course-cta-row">
+            <span class="course-price">Free <small>$39</small></span>
+            <a href="course.html#linux" class="btn btn-primary btn-sm">Start Learning</a>
+          </div>
+        </div>
+
+        <!-- Cybersecurity -->
+        <div class="course-card-large glass-card reveal reveal-delay-2">
+          <div class="course-icon">
+            <img src="assets/icons/cybersecurity.svg" alt="Cybersecurity" width="40" height="40" />
+          </div>
+          <h3>Cybersecurity</h3>
+          <p>Defend the digital world. Learn cryptography, ethical hacking, penetration testing, SIEM, incident response, and compliance frameworks like NIST &amp; ISO.</p>
+          <div class="course-topics">
+            <span>Cryptography</span>
+            <span>Ethical Hacking</span>
+            <span>Pentesting</span>
+            <span>SIEM</span>
+            <span>Incident Response</span>
+            <span>Compliance</span>
+          </div>
+          <div class="course-meta">
+            <span class="meta-badge diff-intermediate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Intermediate
+            </span>
+            <span class="meta-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 14 Weeks
+            </span>
+          </div>
+          <div class="course-cta-row">
+            <span class="course-price">Free <small>$79</small></span>
+            <a href="course.html#cybersecurity" class="btn btn-primary btn-sm">Start Learning</a>
+          </div>
+        </div>
+
+        <!-- Programming -->
+        <div class="course-card-large glass-card reveal reveal-delay-3">
+          <div class="course-icon">
+            <img src="assets/icons/programming.svg" alt="Programming" width="40" height="40" />
+          </div>
+          <h3>Programming</h3>
+          <p>Build real software. Start with Python and JavaScript, then dive into data structures, algorithms, APIs, and full-stack development with practical projects.</p>
+          <div class="course-topics">
+            <span>Python</span>
+            <span>JavaScript</span>
+            <span>Data Structures</span>
+            <span>APIs</span>
+            <span>Git</span>
+            <span>Projects</span>
+          </div>
+          <div class="course-meta">
+            <span class="meta-badge diff-beginner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Beginner — Advanced
+            </span>
+            <span class="meta-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 16 Lessons
+            </span>
+          </div>
+          <div class="course-cta-row">
+            <span class="course-price">Free <small>$59</small></span>
+            <a href="course.html#programming" class="btn btn-primary btn-sm">Start Learning</a>
+          </div>
+        </div>
+
+        <!-- Cloud Computing -->
+        <div class="course-card-large glass-card reveal reveal-delay-4">
+          <div class="course-icon">
+            <img src="assets/icons/cloud-computing.svg" alt="Cloud Computing" width="40" height="40" />
+          </div>
+          <h3>Cloud Computing</h3>
+          <p>Deploy, scale and manage applications on AWS, Azure, and GCP. From virtual machines to serverless and container orchestration.</p>
+          <div class="course-topics">
+            <span>AWS</span>
+            <span>Azure</span>
+            <span>GCP</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Serverless</span>
+          </div>
+          <div class="course-meta">
+            <span class="meta-badge diff-intermediate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Intermediate
+            </span>
+            <span class="meta-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 12 Lessons
+            </span>
+          </div>
+          <div class="course-cta-row">
+            <span class="course-price">Free <small>$69</small></span>
+            <a href="course.html#cloud" class="btn btn-primary btn-sm">Start Learning</a>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="course-card-large glass-card reveal reveal-delay-5">
+          <div class="course-icon">
+            <img src="assets/icons/database.svg" alt="Database" width="40" height="40" />
+          </div>
+          <h3>Database Engineering</h3>
+          <p>Design, query and optimize databases with SQL, NoSQL, and modern data modeling techniques. From PostgreSQL to MongoDB.</p>
+          <div class="course-topics">
+            <span>SQL</span>
+            <span>NoSQL</span>
+            <span>PostgreSQL</span>
+            <span>MongoDB</span>
+            <span>Indexing</span>
+            <span>Normalization</span>
+          </div>
+          <div class="course-meta">
+            <span class="meta-badge diff-beginner">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Beginner
+            </span>
+            <span class="meta-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 10 Lessons
+            </span>
+          </div>
+          <div class="course-cta-row">
+            <span class="course-price">Free <small>$49</small></span>
+            <a href="course.html#database" class="btn btn-primary btn-sm">Start Learning</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Frequently Asked <span class="accent">Questions</span></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item glass-card">
+          <button class="faq-question">
+            Are the courses really free?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes, all core course content is completely free. Premium certificates and advanced labs are available at affordable prices.</div></div>
+        </div>
+        <div class="faq-item glass-card">
+          <button class="faq-question">
+            Do I need prior experience?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Not at all! Our courses are designed for complete beginners and gradually progress to advanced topics.</div></div>
+        </div>
+        <div class="faq-item glass-card">
+          <button class="faq-question">
+            Are there hands-on labs?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Absolutely. Every course includes interactive labs, real-world projects, and browser-based virtual environments to practice what you learn.</div></div>
+        </div>
+        <div class="faq-item glass-card">
+          <button class="faq-question">
+            Will I receive a certificate?
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes, upon completing each course you'll earn a verified certificate that you can share on LinkedIn and your resume.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-banner">
+    <div class="container">
+      <div class="glass-card reveal">
+        <h2>Ready to Start Your <span class="accent">Journey?</span></h2>
+        <p>Join thousands of students already learning at ITVerse Academy. No credit card required.</p>
+        <a href="#" class="btn btn-primary">Get Started Free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (shared) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-mark">IT</span>
+            <span class="logo-text"><strong>ITVERSE</strong><small>Academy</small></span>
+          </a>
+          <p>Empowering the next generation of IT professionals with industry-focused, hands-on education for a connected world.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="roadmaps.html">Roadmaps</a>
+            <a href="blog.html">Blog</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Community</a>
+            <a href="#">Documentation</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for new courses, articles, and IT insights.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <span class="made">ITVerse Academy</span>. All rights reserved.</p>
+        <p>Made with 💙 for the IT community</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

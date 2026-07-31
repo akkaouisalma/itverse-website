@@ -1,0 +1,42 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course — ITVerse Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader"><div class="loader-ring"></div><span class="loader-text">Loading</span></div>
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 9l-3 3 3 3M19 9l3 3-3 3M14 5l-4 14"/></svg></span><span class="logo-text"><strong>ITVerse</strong><small>ACADEMY</small></span></a>
+      <nav class="nav-menu" id="navMenu"><a href="index.html" class="nav-link">Home</a><a href="courses.html" class="nav-link">Courses</a><a href="roadmaps.html" class="nav-link">Roadmaps</a><a href="blog.html" class="nav-link">Blog</a><a href="resources.html" class="nav-link">Resources</a><a href="about.html" class="nav-link">About</a><a href="contact.html" class="nav-link">Contact</a></nav>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div id="courseDetail"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><span class="logo-mark">IT</span><span class="logo-text"><strong>ITVerse</strong><small>ACADEMY</small></span></a><p>Empowering the next generation of IT professionals with industry-focused, hands-on education.</p></div>
+        <div><h4>Quick Links</h4><div class="footer-links"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="roadmaps.html">Roadmaps</a><a href="blog.html">Blog</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div>
+        <div><h4>Support</h4><div class="footer-links"><a href="#">FAQ</a><a href="#">Community</a><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div></div>
+        <div class="footer-newsletter"><h4>Stay Updated</h4><p>Subscribe for new courses and insights.</p><form class="newsletter-form" onsubmit="event.preventDefault();alert('Subscribed!');"><input type="email" placeholder="Enter your email" required /><button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button></form></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 <span class="made">ITVerse Academy</span>. All rights reserved.</p><p>Made with 💙 for the IT community</p></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg></button>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+

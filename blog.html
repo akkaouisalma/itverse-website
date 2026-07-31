@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — ITVerse Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">IT</span>
+        <span class="logo-text"><strong>ITVERSE</strong><small>Academy</small></span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="courses.html" class="nav-link">Courses</a></li>
+        <li><a href="roadmaps.html" class="nav-link">Roadmaps</a></li>
+        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li><a href="resources.html" class="nav-link">Resources</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="hero-bg">
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="container">
+      <p class="crumbs"><a href="index.html">Home</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg> Blog</p>
+      <h1>Latest <span class="accent">Articles</span></h1>
+      <p>Insights, tutorials, and deep dives into networking, Linux, cybersecurity, and programming — written by IT professionals.</p>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <section class="section">
+    <div class="container">
+      <div class="articles-grid">
+        <article class="article-card glass-card reveal">
+          <div class="article-thumb">
+            <img src="assets/images/blog-1.svg" alt="Understanding the OSI Model" loading="lazy" />
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="cat">Networking</span>
+              <span>7 min read</span>
+            </div>
+            <h3>Understanding the OSI Model: A Complete Guide</h3>
+            <p>Break down each layer of the OSI model with real-world examples and practical analogies that make networking click.</p>
+            <a href="#" class="read-more">
+              Read Article
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="article-card glass-card reveal reveal-delay-1">
+          <div class="article-thumb">
+            <img src="assets/images/blog-2.svg" alt="Linux Permissions Explained" loading="lazy" />
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="cat">Linux</span>
+              <span>5 min read</span>
+            </div>
+            <h3>Linux File Permissions: chmod, chown &amp; umask</h3>
+            <p>Master Linux permissions with practical examples. Understand rwx, octal notation, and how to secure your files.</p>
+            <a href="#" class="read-more">
+              Read Article
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="article-card glass-card reveal reveal-delay-2">
+          <div class="article-thumb">
+            <img src="assets/images/blog-3.svg" alt="Cybersecurity Basics" loading="lazy" />
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="cat">Cybersecurity</span>
+              <span>8 min read</span>
+            </div>
+            <h3>Cybersecurity 101: Threats, Tools &amp; Best Practices</h3>
+            <p>An introduction to the cybersecurity landscape — common threats, defensive tools, and habits every professional needs.</p>
+            <a href="#" class="read-more">
+              Read Article
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="article-card glass-card reveal reveal-delay-3">
+          <div class="article-thumb">
+            <img src="assets/images/blog-4.svg" alt="Python for Beginners" loading="lazy" />
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="cat">Programming</span>
+              <span>6 min read</span>
+            </div>
+            <h3>Python for Beginners: Your First Week of Code</h3>
+            <p>A practical roadmap for your first week learning Python — from installation to building your first CLI tool.</p>
+            <a href="#" class="read-more">
+              Read Article
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="article-card glass-card reveal reveal-delay-4">
+          <div class="article-thumb">
+            <img src="assets/images/blog-5.svg" alt="Subnetting Made Easy" loading="lazy" />
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="cat">Networking</span>
+              <span>9 min read</span>
+            </div>
+            <h3>Subnetting Made Easy: CIDR, VLSM &amp; Practical Examples</h3>
+            <p>Stop struggling with subnetting. Learn CIDR notation, VLSM, and how to divide networks like a pro.</p>
+            <a href="#" class="read-more">
+              Read Article
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="article-card glass-card reveal reveal-delay-5">
+          <div class="article-thumb">
+            <img src="assets/images/blog-6.svg" alt="SIEM Explained" loading="lazy" />
+          </div>
+          <div class="article-body">
+            <div class="article-meta">
+              <span class="cat">Cybersecurity</span>
+              <span>10 min read</span>
+            </div>
+            <h3>SIEM Explained: How Splunk &amp; Wazuh Protect Enterprises</h3>
+            <p>A deep dive into Security Information and Event Management — log collection, correlation rules, and threat detection.</p>
+            <a href="#" class="read-more">
+              Read Article
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter CTA -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Newsletter</span>
+        <h2 class="section-title">Never Miss an <span class="accent">Article</span></h2>
+        <p class="section-sub">Get the latest tutorials and insights delivered straight to your inbox every week.</p>
+      </div>
+      <div style="max-width:480px;margin:0 auto;">
+        <form class="newsletter-form" style="padding:8px;border-radius:100px;" onsubmit="event.preventDefault(); alert('Subscribed!');">
+          <input type="email" placeholder="your@email.com" required />
+          <button type="submit" style="width:auto;padding:12px 24px;border-radius:100px;font-family:var(--font-heading);font-size:0.75rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;gap:8px;" aria-label="Subscribe">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-mark">IT</span>
+            <span class="logo-text"><strong>ITVERSE</strong><small>Academy</small></span>
+          </a>
+          <p>Empowering the next generation of IT professionals with industry-focused, hands-on education for a connected world.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="roadmaps.html">Roadmaps</a>
+            <a href="blog.html">Blog</a>
+            <a href="resources.html">Resources</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Community</a>
+            <a href="#">Documentation</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for new courses, articles, and IT insights.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <span class="made">ITVerse Academy</span>. All rights reserved.</p>
+        <p>Made with 💙 for the IT community</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

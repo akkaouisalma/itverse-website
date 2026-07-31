@@ -1,0 +1,251 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ITVerse Academy — Learn IT from zero. Networking, Linux, Cybersecurity, Programming, Cloud & Database courses." />
+  <meta name="theme-color" content="#0B0B0B" />
+  <title>ITVerse Academy — Learn IT From Zero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <span class="loader-text">Loading</span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="ITVerse Academy Home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+            <path d="M5 9l-3 3 3 3M19 9l3 3-3 3M14 5l-4 14"/>
+          </svg>
+        </span>
+        <span class="logo-text"><strong>ITVerse</strong><small>ACADEMY</small></span>
+      </a>
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="roadmaps.html" class="nav-link">Roadmaps</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+      <div class="hero-grid"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge"><span class="dot"></span> Next-gen IT Academy</span>
+        <h1 class="hero-title">Learn IT <span class="accent">From Zero</span></h1>
+        <div class="hero-subtitle">
+          <span id="typewriter"></span><span class="type-cursor"></span>
+        </div>
+        <p class="hero-desc">Master in-demand tech skills with structured paths, hands-on labs and real-world projects. Start your journey today and become the engineer the future needs.</p>
+        <div class="hero-buttons">
+          <a href="courses.html" class="btn btn-primary">Start Learning<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="courses.html" class="btn btn-outline">Browse Courses</a>
+          <button class="btn btn-outline" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><h3 data-count="12000">0</h3><p>Active Students</p></div>
+          <div class="stat"><h3 data-count="240">0</h3><p>Video Lessons</p></div>
+          <div class="stat"><h3 data-count="98">0</h3><p>Success Rate %</p></div>
+          <div class="stat"><h3 data-count="45">0</h3><p>Expert Mentors</p></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/images/hero-illustration.svg" alt="ITVerse Academy cyber illustration" />
+        <div class="float-chip chip-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Secure Labs</span></div>
+        <div class="float-chip chip-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span>Live Progress</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Strip -->
+  <div class="tech-strip" aria-hidden="true">
+    <div class="tech-strip-track">
+      <span>Networking</span><span>Linux</span><span>Cybersecurity</span><span>Python</span><span>Cloud</span><span>DevOps</span><span>Bash</span><span>TCP/IP</span><span>Kali</span><span>Database</span>
+      <span>Networking</span><span>Linux</span><span>Cybersecurity</span><span>Python</span><span>Cloud</span><span>DevOps</span><span>Bash</span><span>TCP/IP</span><span>Kali</span><span>Database</span>
+    </div>
+  </div>
+
+  <!-- Featured Courses -->
+  <section class="section" id="courses">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Courses</span>
+        <h2 class="section-title">Featured <span class="accent">Courses</span></h2>
+        <p class="section-sub">Six core domains. One mission: turn you into a job-ready IT professional.</p>
+      </div>
+      <div class="courses-grid">
+        <div class="glass-card course-card reveal"><div class="course-icon"><img src="assets/icons/networking.svg" alt="Networking" /></div><h3>Networking</h3><p>Understand how data travels. Master IP, routing, switching &amp; security fundamentals.</p><div class="course-meta"><span class="meta-badge diff-beginner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Beginner</span><span class="meta-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12 Lessons</span></div><a href="course.html#networking" class="btn btn-primary btn-sm">Continue Learning</a></div>
+        <div class="glass-card course-card reveal reveal-delay-1"><div class="course-icon"><img src="assets/icons/linux.svg" alt="Linux" /></div><h3>Linux</h3><p>Conquer the OS that powers the internet. From bash to system administration.</p><div class="course-meta"><span class="meta-badge diff-beginner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Beginner</span><span class="meta-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 Lessons</span></div><a href="course.html#linux" class="btn btn-primary btn-sm">Continue Learning</a></div>
+        <div class="glass-card course-card reveal reveal-delay-2"><div class="course-icon"><img src="assets/icons/cybersecurity.svg" alt="Cybersecurity" /></div><h3>Cybersecurity</h3><p>Defend the digital frontier. Ethical hacking, cryptography &amp; incident response.</p><div class="course-meta"><span class="meta-badge diff-intermediate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Intermediate</span><span class="meta-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>14 Lessons</span></div><a href="course.html#cybersecurity" class="btn btn-primary btn-sm">Continue Learning</a></div>
+        <div class="glass-card course-card reveal reveal-delay-3"><div class="course-icon"><img src="assets/icons/programming.svg" alt="Programming" /></div><h3>Programming</h3><p>Build real software. Python, JavaScript, APIs &amp; full-stack development.</p><div class="course-meta"><span class="meta-badge diff-beginner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Beginner</span><span class="meta-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>16 Lessons</span></div><a href="course.html#programming" class="btn btn-primary btn-sm">Continue Learning</a></div>
+        <div class="glass-card course-card reveal reveal-delay-4"><div class="course-icon"><img src="assets/icons/cloud-computing.svg" alt="Cloud Computing" /></div><h3>Cloud Computing</h3><p>Deploy, scale and manage apps on AWS, Azure &amp; GCP from the ground up.</p><div class="course-meta"><span class="meta-badge diff-intermediate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Intermediate</span><span class="meta-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>12 Lessons</span></div><a href="course.html#cloud" class="btn btn-primary btn-sm">Continue Learning</a></div>
+        <div class="glass-card course-card reveal reveal-delay-5"><div class="course-icon"><img src="assets/icons/database.svg" alt="Database" /></div><h3>Database</h3><p>Design, query and optimize databases with SQL, NoSQL and modern data modeling.</p><div class="course-meta"><span class="meta-badge diff-beginner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Beginner</span><span class="meta-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>10 Lessons</span></div><a href="course.html#database" class="btn btn-primary btn-sm">Continue Learning</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learning Paths -->
+  <section class="section section-alt" id="paths">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Learning Paths</span>
+        <h2 class="section-title">Choose Your <span class="accent">Journey</span></h2>
+        <p class="section-sub">Follow a structured path designed by industry experts to take you from zero to job-ready.</p>
+      </div>
+      <div class="paths-grid">
+        <div class="glass-card path-card reveal"><div class="path-num">01</div><div><h3>Network Engineer Track</h3><p>Become a networking expert. From basic protocols to complex enterprise topologies.</p><div class="path-steps"><span>Networking</span><span>Linux</span><span>Security</span></div></div></div>
+        <div class="glass-card path-card reveal reveal-delay-1"><div class="path-num">02</div><div><h3>Security Analyst Track</h3><p>Defend organizations against cyber threats with hands-on security skills.</p><div class="path-steps"><span>Networking</span><span>Linux</span><span>Cybersecurity</span><span>Cloud</span></div></div></div>
+        <div class="glass-card path-card reveal reveal-delay-2"><div class="path-num">03</div><div><h3>DevOps Engineer Track</h3><p>Bridge development and operations with automation and cloud technologies.</p><div class="path-steps"><span>Linux</span><span>Programming</span><span>Cloud</span><span>Databases</span></div></div></div>
+        <div class="glass-card path-card reveal reveal-delay-3"><div class="path-num">04</div><div><h3>Full-Stack Developer Track</h3><p>Build modern web applications from frontend to backend and database.</p><div class="path-steps"><span>Programming</span><span>Databases</span><span>Cloud</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Lessons -->
+  <section class="section" id="lessons">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Latest Lessons</span>
+        <h2 class="section-title">Continue <span class="accent">Learning</span></h2>
+        <p class="section-sub">Pick up where you left off or start a new topic. Fresh content added weekly.</p>
+      </div>
+      <div class="lessons-grid">
+        <div class="glass-card lesson-card reveal"><div class="lesson-top"><div class="course-icon"><img src="assets/icons/networking.svg" alt="" /></div><h4>Introduction to Networking</h4></div><p>Learn how computers communicate, what protocols are, and the first steps to understanding networks.</p><div class="lesson-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 25 min</span><span>Networking</span></div></div>
+        <div class="glass-card lesson-card reveal reveal-delay-1"><div class="lesson-top"><div class="course-icon"><img src="assets/icons/linux.svg" alt="" /></div><h4>Linux File System Explained</h4></div><p>Navigate the Linux file system like a pro. Understand directories, mounting, and key paths.</p><div class="lesson-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 18 min</span><span>Linux</span></div></div>
+        <div class="glass-card lesson-card reveal reveal-delay-2"><div class="lesson-top"><div class="course-icon"><img src="assets/icons/cybersecurity.svg" alt="" /></div><h4>What is Cryptography?</h4></div><p>Understand encryption, decryption, hashing, and how cryptography protects modern communications.</p><div class="lesson-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 22 min</span><span>Cybersecurity</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose -->
+  <section class="section section-alt" id="why">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Built for <span class="accent">Your Success</span></h2>
+        <p class="section-sub">We designed every detail to help you learn faster, remember more, and achieve your IT goals.</p>
+      </div>
+      <div class="why-grid">
+        <div class="glass-card why-card reveal"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Hands-On Labs</h3><p>Practice in real browser-based environments. No setup required.</p></div>
+        <div class="glass-card why-card reveal reveal-delay-1"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div><h3>Structured Paths</h3><p>Step-by-step curricula designed by industry professionals.</p></div>
+        <div class="glass-card why-card reveal reveal-delay-2"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Learn at Your Pace</h3><p>Self-paced courses with lifetime access. Start anytime, anywhere.</p></div>
+        <div class="glass-card why-card reveal reveal-delay-3"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg></div><h3>Community Support</h3><p>Join a community of learners and mentors helping each other grow.</p></div>
+        <div class="glass-card why-card reveal reveal-delay-4"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3>Certifications</h3><p>Earn verifiable certificates to showcase on LinkedIn and your resume.</p></div>
+        <div class="glass-card why-card reveal reveal-delay-5"><div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><h3>Track Progress</h3><p>Monitor your learning journey with real-time progress tracking.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">Loved By <span class="accent">Students</span> Worldwide</h2>
+        <p class="section-sub">Real results from real learners who started from absolute zero.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="glass-card testimonial-card reveal"><div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><blockquote>"I knew nothing about IT six months ago. Today I work as a junior network technician. ITVerse's roadmap was my compass."</blockquote><div class="testimonial-author"><div class="avatar">SA</div><div><h4>Sarah Amrani</h4><p>Network Technician</p></div></div></div>
+        <div class="glass-card testimonial-card reveal reveal-delay-1"><div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><blockquote>"The Linux track changed everything. The labs are so immersive you forget you're studying. Highly recommended."</blockquote><div class="testimonial-author"><div class="avatar">DK</div><div><h4>David Kim</h4><p>Linux Administrator</p></div></div></div>
+        <div class="glass-card testimonial-card reveal reveal-delay-2"><div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><blockquote>"The cybersecurity path is pure gold. I went from zero to passing my Security+ in just 3 months. Thank you ITVerse!"</blockquote><div class="testimonial-author"><div class="avatar">ML</div><div><h4>Maria Lopez</h4><p>Security Analyst</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Frequently Asked <span class="accent">Questions</span></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item glass-card"><button class="faq-question">Are the courses really free?<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-answer"><div class="faq-answer-inner">Yes, all core course content is completely free. Premium certificates and advanced labs are available at affordable prices.</div></div></div>
+        <div class="faq-item glass-card"><button class="faq-question">Do I need prior experience?<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-answer"><div class="faq-answer-inner">Not at all! Our courses are designed for complete beginners and gradually progress to advanced topics.</div></div></div>
+        <div class="faq-item glass-card"><button class="faq-question">Are there hands-on labs?<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-answer"><div class="faq-answer-inner">Absolutely. Every course includes interactive labs, real-world projects, and browser-based virtual environments.</div></div></div>
+        <div class="faq-item glass-card"><button class="faq-question">Will I receive a certificate?<span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-answer"><div class="faq-answer-inner">Yes, upon completing each course you'll earn a verified certificate that you can share on LinkedIn and your resume.</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section" id="newsletter">
+    <div class="container">
+      <div class="glass-card" style="padding:50px 40px;text-align:center;background:radial-gradient(ellipse at top,rgba(0,191,255,0.12),transparent 60%),var(--bg-card);">
+        <div class="section-head" style="margin-bottom:24px;">
+          <span class="section-tag">Newsletter</span>
+          <h2 class="section-title">Stay <span class="accent">Updated</span></h2>
+          <p class="section-sub">Get the latest courses, articles, and IT insights delivered to your inbox.</p>
+        </div>
+        <form style="max-width:480px;margin:0 auto;display:flex;gap:10px;padding:8px;border:1px solid rgba(255,255,255,0.12);border-radius:100px;background:rgba(255,255,255,0.03);" onsubmit="event.preventDefault();alert('Subscribed!');">
+          <input type="email" placeholder="your@email.com" style="flex:1;min-width:0;background:transparent;border:none;outline:none;color:var(--text);font-size:0.9rem;padding:10px 16px;" required />
+          <button type="submit" class="btn btn-primary btn-sm" style="border-radius:100px;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><span class="logo-mark">IT</span><span class="logo-text"><strong>ITVerse</strong><small>ACADEMY</small></span></a>
+          <p>Empowering the next generation of IT professionals with industry-focused, hands-on education for a connected world.</p>
+        </div>
+        <div><h4>Quick Links</h4><div class="footer-links"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="roadmaps.html">Roadmaps</a><a href="blog.html">Blog</a><a href="resources.html">Resources</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></div>
+        <div><h4>Support</h4><div class="footer-links"><a href="#">FAQ</a><a href="#">Community</a><a href="#">Documentation</a><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div></div>
+        <div class="footer-newsletter"><h4>Stay Updated</h4><p>Subscribe for new courses, articles, and IT insights.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault();alert('Thanks for subscribing!');"><input type="email" placeholder="Enter your email" required /><button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button></form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 <span class="made">ITVerse Academy</span>. All rights reserved.</p>
+        <p>Made with 💙 for the IT community</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-modal">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="text" id="searchInput" placeholder="Search courses, lessons..." autocomplete="off" />
+        <button class="close-search" id="closeSearch" aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
